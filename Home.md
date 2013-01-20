@@ -1,6 +1,8 @@
 Welcome to the Android-Universal-Image-Loader wiki!
 
  * [Quick Setup](https://github.com/nostra13/Android-Universal-Image-Loader#quick-setup)
+ * [[Configuration]]
+ * [[Display Options]]
  * [[Usage]]
  * [[Library Map]]
  * [[Useful Info]]
