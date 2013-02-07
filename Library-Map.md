@@ -24,7 +24,8 @@ StorageUtils |
 			 | - getOwnCacheDirectory(Context, String)
 
 			 
-ImageScaleType | IN_SAMPLE_POWER_OF_2
+ImageScaleType | NONE
+			   | IN_SAMPLE_POWER_OF_2
 			   | IN_SAMPLE_INT
 			   | EXACTLY
 			   | EXACTLY_STRETCHED
