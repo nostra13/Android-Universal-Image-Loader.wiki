@@ -47,8 +47,8 @@ ImageLoadingListener |
 |---- SimpleImageLoadingListener
 
 ImageDownloader
-|---- URLConnectionImageDownloader
-|---- HttpClientImageDownloader
+|---- BaseImageDownloader
+      |---- HttpClientImageDownloader
 
 BitmapDisplayer
 |---- SimpleBitmapDisplayer
