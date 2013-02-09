@@ -1,12 +1,15 @@
 <pre>
 ImageLoader |
 			| - init(ImageLoaderConfiguration)
+			| - isInited()
 			| - displayImage(...)
 			| - loadImage(...)
 			| - getMemoryCache()
 			| - clearMemoryCache()
 			| - getDiscCache()
 			| - clearDiscCache()
+			| - denyNetworkDownloads()
+			| - allowNetworkDownloads()
 			| - pause()
 			| - resume()
 			| - stop()
@@ -35,20 +38,23 @@ QueueProcessingType | FIFO
 
 FailReason | IO_ERROR
 		   | OUT_OF_MEMORY
+		   | UNSUPPORTED_URI_SCHEME
+		   | NETWORK_DENIED
 		   | UNKNOWN
 
 
 
 ImageLoadingListener |
-|					 | - onLoadingStarted()
-|					 | - onLoadingFailed(FailReason)
-|					 | - onLoadingComplete(Bitmap)
-|					 | - onLoadingCancelled()
+|					 | - onLoadingStarted(String, View)
+|					 | - onLoadingFailed(String, View, FailReason)
+|					 | - onLoadingComplete(String, View, Bitmap)
+|					 | - onLoadingCancelled(String, View)
 |---- SimpleImageLoadingListener
 
 ImageDownloader
 |---- BaseImageDownloader
       |---- HttpClientImageDownloader
+      |---- NetworkDeniedImageDownloader
 
 BitmapDisplayer
 |---- SimpleBitmapDisplayer
