@@ -8,8 +8,8 @@ ImageLoader |
 			| - clearMemoryCache()
 			| - getDiscCache()
 			| - clearDiscCache()
-			| - denyNetworkDownloads()
-			| - allowNetworkDownloads()
+			| - denyNetworkDownloads(boolean)
+			| - handleSlowNetwork(boolean)
 			| - pause()
 			| - resume()
 			| - stop()
@@ -53,8 +53,9 @@ ImageLoadingListener |
 
 ImageDownloader
 |---- BaseImageDownloader
-      |---- HttpClientImageDownloader
-      |---- NetworkDeniedImageDownloader
+|      |---- HttpClientImageDownloader
+|---- NetworkDeniedImageDownloader
+|---- SlowNetworkImageDownloader
 
 BitmapDisplayer
 |---- SimpleBitmapDisplayer
@@ -79,6 +80,7 @@ MemoryCacheAware
 |	  		|---- LargestLimitedMemoryCache
 |	  		|---- FIFOLimitedMemoryCache
 |---- LimitedAgeMemoryCache
+|---- LruMemoryCache
 
 FileNameGenerator
 |---- HashCodeFileNameGenerator
