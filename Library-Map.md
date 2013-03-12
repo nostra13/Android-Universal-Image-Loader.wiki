@@ -13,6 +13,7 @@ ImageLoader |
 			| - pause()
 			| - resume()
 			| - stop()
+			| - destroy()
 			| - getLoadingUriForView(ImageView)
 			| - cancelDisplayTask(ImageView)
 
@@ -36,11 +37,11 @@ ImageScaleType | NONE
 QueueProcessingType | FIFO
 					| LIFO
 
-FailReason | IO_ERROR
-		   | OUT_OF_MEMORY
-		   | UNSUPPORTED_URI_SCHEME
-		   | NETWORK_DENIED
-		   | UNKNOWN
+FailReason.FailType | IO_ERROR
+				    | DECODING_ERROR
+				    | NETWORK_DENIED
+				    | OUT_OF_MEMORY
+				    | UNKNOWN
 
 
 
