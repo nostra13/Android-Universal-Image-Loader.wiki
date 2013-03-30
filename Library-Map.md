@@ -58,6 +58,9 @@ ImageDownloader
 |---- NetworkDeniedImageDownloader
 |---- SlowNetworkImageDownloader
 
+ImageDecoder
+|---- BaseImageDecoder
+
 BitmapDisplayer
 |---- SimpleBitmapDisplayer
 |---- FadeInBitmapDisplayer
