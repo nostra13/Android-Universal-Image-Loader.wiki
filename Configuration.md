@@ -19,6 +19,6 @@ ImageLoaderConfiguration config = new ImageLoaderConfiguration.Builder(context)
 		.imageDownloader(new URLConnectionImageDownloader()) // default
 		.tasksProcessingOrder(QueueProcessingType.FIFO) // default
 		.defaultDisplayImageOptions(DisplayImageOptions.createSimple()) // default
-		.enableLogging()
+		.writeDebugLogs()
 		.build();
 ```
