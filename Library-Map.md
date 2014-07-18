@@ -4,10 +4,11 @@ ImageLoader |
 			| - isInited()
 			| - displayImage(...)
 			| - loadImage(...)
+			| - loadImageSync(...)
 			| - getMemoryCache()
 			| - clearMemoryCache()
-			| - getDiscCache()
-			| - clearDiscCache()
+			| - getDiskCache()
+			| - clearDiskCache()
 			| - denyNetworkDownloads(boolean)
 			| - handleSlowNetwork(boolean)
 			| - pause()
@@ -20,6 +21,9 @@ ImageLoader |
 MemoryCacheUtil |
 				| - findCachedBitmapsForImageUri(...)
 				| - findCacheKeysForImageUri(...)
+				| - removeFromCache(...)
+DiskCacheUtil |
+				| - findInCache(...)
 				| - removeFromCache(...)
 
 StorageUtils |
@@ -54,7 +58,6 @@ ImageLoadingListener |
 
 ImageDownloader
 |---- BaseImageDownloader
-|      |---- HttpClientImageDownloader
 |---- NetworkDeniedImageDownloader
 |---- SlowNetworkImageDownloader
 
@@ -65,14 +68,12 @@ BitmapDisplayer
 |---- SimpleBitmapDisplayer
 |---- FadeInBitmapDisplayer
 |---- RoundedBitmapDisplayer
-|---- FakeBitmapDisplayer
+|---- RoundedVignetteBitmapDisplayer
 
-DiscCacheAware
+DiskCache
 |---- BaseDiscCache
 	  |---- UnlimitedDiscCache
-	  |---- LimitedDiscCache
-	  |		|---- TotalSizeLimitedDiscCache
-	  |		|---- FileCountLimitedDiscCache
+	  |---- LruDiskCache
 	  |---- LimitedAgeDiscCache
 
 MemoryCacheAware
