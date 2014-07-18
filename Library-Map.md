@@ -18,6 +18,16 @@ ImageLoader |
 			| - getLoadingUriForView(ImageView)
 			| - cancelDisplayTask(ImageView)
 
+ImageAware |
+		   | - getId()
+		   | - getWidth()
+		   | - getHeight()
+		   | - getScaleType()
+		   | - getWrappedView()
+		   | - isCollected()
+		   | - setImageDrawable(Drawable)
+		   | - setImageBitmap(Bitmap)
+
 MemoryCacheUtil |
 				| - findCachedBitmapsForImageUri(...)
 				| - findCacheKeysForImageUri(...)
