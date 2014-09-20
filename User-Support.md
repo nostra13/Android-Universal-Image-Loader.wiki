@@ -1,5 +1,5 @@
 If you have some problem about UIL then follow next steps:
- 1. Look into **[Useful Info](https://github.com/nostra13/Android-Universal-Image-Loader#useful-info)**
+ 1. Look into **[[Useful Info]]**
  2. Search problem solution on **[StackOverFlow](http://stackoverflow.com/questions/tagged/universal-image-loader)**
  3. Ask your own question on **[StackOverFlow](http://stackoverflow.com/questions/tagged/universal-image-loader)**.<br />
     **Be sure to mention following information** in your question (otherwise a question may be ignored):
