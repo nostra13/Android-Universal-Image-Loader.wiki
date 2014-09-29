@@ -33,7 +33,7 @@ ImageLoader.getInstance().displayImage(imageUrl, imageView, options); // Incomin
 2. If you enabled disk caching then UIL try to cache images on external storage (/sdcard/Android/data/[package_name]/cache). If external storage is not available then images are cached on device's filesystem.
 To provide caching on external storage (SD card) add following permission to AndroidManifest.xml:
  ``` java
-<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="18" />
  ```
 
 3. How UIL define Bitmap size needed for exact ImageView? It searches defined parameters:
