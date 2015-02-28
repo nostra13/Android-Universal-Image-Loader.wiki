@@ -1,6 +1,6 @@
 ImageLoader **Configuration (`ImageLoaderConfiguration`) is global** for application. You should set it once.
 
-All options in Configuration builder are optional. Use only those you really want to customize.<br />*See default values for config options in Java docs for every option.*
+All options in Configuration builder are optional. Use only those you really want to customize.<br />*See default values for config options in [Java docs for every option](https://github.com/nostra13/Android-Universal-Image-Loader/blob/master/library/src/com/nostra13/universalimageloader/core/ImageLoaderConfiguration.java#L199-599).*
 ``` java
 // DON'T COPY THIS CODE TO YOUR PROJECT! This is just example of ALL options using.
 // See the sample project how to use ImageLoader correctly.
