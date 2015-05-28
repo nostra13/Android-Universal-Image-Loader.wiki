@@ -11,6 +11,7 @@ ImageLoader |
 			| - clearDiskCache()
 			| - denyNetworkDownloads(boolean)
 			| - handleSlowNetwork(boolean)
+			| - setDefaultLoadingListener(...)
 			| - pause()
 			| - resume()
 			| - stop()
