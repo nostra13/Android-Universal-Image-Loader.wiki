@@ -1,7 +1,7 @@
 #### 1. Include library
 
 **Manual:**
- * [Download JAR](https://github.com/nostra13/Android-Universal-Image-Loader/raw/master/downloads/universal-image-loader-1.9.3.jar)
+ * [Download JAR](https://github.com/nostra13/Android-Universal-Image-Loader/raw/master/downloads/universal-image-loader-1.9.4.jar)
  * Put the JAR in the **libs** subfolder of your Android project
 
 or
@@ -11,7 +11,7 @@ or
 <dependency>
 	<groupId>com.nostra13.universalimageloader</groupId>
 	<artifactId>universal-image-loader</artifactId>
-	<version>1.9.3</version>
+	<version>1.9.4</version>
 </dependency>
 ```
 
@@ -19,7 +19,7 @@ or
 
 **Gradle dependency:**
 ``` groovy
-compile 'com.nostra13.universalimageloader:universal-image-loader:1.9.3'
+compile 'com.nostra13.universalimageloader:universal-image-loader:1.9.4'
 ```
 
 #### 2. Android Manifest
