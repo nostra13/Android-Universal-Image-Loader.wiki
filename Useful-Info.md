@@ -1,4 +1,4 @@
-1. **Caching is NOT enabled by default.** If you want loaded images will be cached in memory and/or on disk then you should enable caching in DisplayImageOptions this way:
+1. **Caching is NOT enabled by default.** If you want loaded images to be cached in memory and/or on disk then you should enable caching in DisplayImageOptions this way:
  ``` java
 // Create default options which will be used for every 
 //  displayImage(...) call if no options will be passed to this method
