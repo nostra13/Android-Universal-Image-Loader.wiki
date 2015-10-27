@@ -7,7 +7,7 @@ All options in Configuration builder are optional. Use only those you really wan
 File cacheDir = StorageUtils.getCacheDirectory(context);
 ImageLoaderConfiguration config = new ImageLoaderConfiguration.Builder(context)
 		.memoryCacheExtraOptions(480, 800) // default = device screen dimensions
-		.diskCacheExtraOptions(480, 800, null)
+		.discCacheExtraOptions(480, 800, null)
 		.taskExecutor(...)
 		.taskExecutorForCachedImages(...)
 		.threadPoolSize(3) // default
@@ -17,10 +17,10 @@ ImageLoaderConfiguration config = new ImageLoaderConfiguration.Builder(context)
 		.memoryCache(new LruMemoryCache(2 * 1024 * 1024))
 		.memoryCacheSize(2 * 1024 * 1024)
 		.memoryCacheSizePercentage(13) // default
-		.diskCache(new UnlimitedDiskCache(cacheDir)) // default
-		.diskCacheSize(50 * 1024 * 1024)
-		.diskCacheFileCount(100)
-		.diskCacheFileNameGenerator(new HashCodeFileNameGenerator()) // default
+		.discCache(new UnlimitedDiscCache(cacheDir)) // default
+		.discCacheSize(50 * 1024 * 1024)
+		.discCacheFileCount(100)
+		.discCacheFileNameGenerator(new HashCodeFileNameGenerator()) // default
 		.imageDownloader(new BaseImageDownloader(context)) // default
 		.imageDecoder(new BaseImageDecoder()) // default
 		.defaultDisplayImageOptions(DisplayImageOptions.createSimple()) // default
