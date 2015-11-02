@@ -13,7 +13,7 @@ DisplayImageOptions options = new DisplayImageOptions.Builder()
 		.resetViewBeforeLoading(false)  // default
 		.delayBeforeLoading(1000)
 		.cacheInMemory(false) // default
-		.cacheOnDisc(false) // default
+		.cacheOnDisk(false) // default
 		.preProcessor(...)
 		.postProcessor(...)
 		.extraForDownloader(...)
