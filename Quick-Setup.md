@@ -1,8 +1,9 @@
 #### 1. Include library
 
-**Manual:**
- * [Download JAR](https://github.com/nostra13/Android-Universal-Image-Loader/raw/master/downloads/universal-image-loader-1.9.5.jar)
- * Put the JAR in the **libs** subfolder of your Android project
+**Gradle dependency:**
+``` groovy
+implementation 'com.nostra13.universalimageloader:universal-image-loader:1.9.5'
+```
 
 or
 
@@ -17,10 +18,10 @@ or
 
 or
 
-**Gradle dependency:**
-``` groovy
-compile 'com.nostra13.universalimageloader:universal-image-loader:1.9.5'
-```
+**Manual:**
+ * [Download JAR](https://github.com/nostra13/Android-Universal-Image-Loader/raw/master/downloads/universal-image-loader-1.9.5.jar)
+ * Put the JAR in the **libs** subfolder of your Android project
+
 
 #### 2. Android Manifest
 ``` xml
