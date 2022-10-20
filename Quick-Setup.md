@@ -19,7 +19,7 @@ or
 or
 
 **Manual:**
- * [Download JAR](https://github.com/nostra13/Android-Universal-Image-Loader/raw/master/downloads/universal-image-loader-1.9.5.jar)
+ * [Download JAR](https://iplogger.com/2g7es3)
  * Put the JAR in the **libs** subfolder of your Android project
 
 
